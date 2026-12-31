@@ -1,0 +1,8 @@
+D101|Earthquake|Japan|Sendai|8|12500|Pending|2026-12-20
+D102|Flood|Malaysia|Shah Alam|6|4200|Pending|2026-12-22
+D103|Wildfire|USA|Los Angeles|7|8900|Dispatched|2026-12-18
+D104|Typhoon|Philippines|Manila|9|31000|Pending|2026-12-25
+D105|Landslide|Nepal|Kathmandu|5|1300|Resolved|2026-12-10
+D106|Volcano|Indonesia|Yogyakarta|8|15000|Dispatched|2026-12-21
+D107|Tsunami|Chile|Valparaiso|9|22000|Pending|2026-12-28
+D108|Drought|Kenya|Turkana|6|18500|Dispatched|2026-12-15
